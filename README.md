@@ -1,6 +1,6 @@
 ### hi, i'm shahan
 
-computer engineering undergrad in delhi. i build a lot of things and document almost none of them (working on it).
+computer engineering undergrad. i build a lot of things and document almost none of them (working on it).
 
 these days it's mostly ML systems: compilers, inference, making transformers cheaper to run. on the side there's a godot game, a tamagotchi for planes, and whatever else got stuck in my head at 2am.
 
